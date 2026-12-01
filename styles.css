@@ -216,6 +216,20 @@ body.dark-mode .nav-link.active {
     font-size: 1rem;
 }
 
+.toggle .theme-icon {
+    width: 24px;
+    height: 24px;
+}
+
+.toggle .theme-icon-moon,
+body.dark-mode .toggle .theme-icon-sun {
+    display: none;
+}
+
+body.dark-mode .toggle .theme-icon-moon {
+    display: block;
+}
+
 .toggle,
 .mobile-menu-toggle {
     border: 1px solid var(--divider-color);
@@ -1016,6 +1030,11 @@ hr {
 .socials-container .fa-envelope { color: #EA4335; }
 .socials-container .fa-github { color: #181717; }
 .socials-container .fa-square-x-twitter { color: #181717; }
+
+body.dark-mode .socials-container .fa-github,
+body.dark-mode .socials-container .fa-square-x-twitter {
+    color: #fff;
+}
 
 
 /* Footer */

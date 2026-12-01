@@ -26,10 +26,6 @@ document.addEventListener("DOMContentLoaded", () => {
         themeToggle?.setAttribute("aria-pressed", String(isDark));
 
         if (themeToggle) {
-            const icon = themeToggle.querySelector("i");
-            if (icon) {
-                icon.className = isDark ? "fa-solid fa-moon" : "fa-solid fa-sun";
-            }
             themeToggle.setAttribute(
                 "aria-label",
                 isDark ? "Switch to light mode" : "Switch to dark mode"
