@@ -930,6 +930,11 @@ hr {
     transition: border-color 0.2s ease, color 0.2s ease;
 }
 
+.project-cta:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 3px;
+}
+
 .project-cards:hover .project-cta {
     border-color: var(--button-background-color2);
     color: var(--button-background-color2);
@@ -1396,6 +1401,11 @@ body.dark-mode .socials-container .fa-square-x-twitter {
 }
 
 @media (max-width: 600px) {
+    .about .about-stack {
+        grid-auto-rows: 1fr;
+        align-items: stretch;
+    }
+
     .reveal-enabled .reveal-left,
     .reveal-enabled .reveal-right {
         translate: 0 var(--reveal-distance);
